@@ -1,0 +1,11 @@
+# installed / built (recreate with `npm install` and `npm run build`)
+node_modules/
+dist/
+# voice-recording tools (1.4 GB, only needed to re-record narration; clips are in public/audio)
+.kokoro/
+# large original source files kept outside GitHub
+data-raw/lem/*.blend
+public/models/moon/cinematic-moon.fbx
+__pycache__/
+*.pyc
+.DS_Store

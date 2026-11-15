@@ -1,0 +1,95 @@
+{
+  "_comment": "Search terms for the NASA Image and Video Library (images.nasa.gov). One entry per image slot: 'card' = Cosmic Card hero photo, then one list per timeline event in the same order as machines.json. Each list is tried in order until an unused image is found. These are search hints only - no fact shown on the site comes from here.",
+  "apollo11-lm": {
+    "card": ["Apollo 11 lunar module Eagle", "Apollo 11 LM Eagle surface"],
+    "events": [
+      ["Apollo 11 launch Saturn V", "Apollo 11 liftoff"],
+      ["Apollo 11 Eagle landed Tranquility Base", "Apollo 11 lunar module descent"],
+      ["Apollo 11 Aldrin bootprint", "Apollo 11 Armstrong first step", "Apollo 11 Aldrin moonwalk"],
+      ["Apollo 11 ascent stage rendezvous", "Apollo 11 Eagle ascent stage Columbia"],
+      ["Apollo 11 EASEP seismometer", "Apollo 11 passive seismic experiment"]
+    ]
+  },
+  "apollo12-lm": {
+    "card": ["Apollo 12 lunar module Intrepid", "Apollo 12 LM Intrepid surface"],
+    "events": [
+      ["Apollo 12 launch", "Apollo 12 liftoff Saturn V"],
+      ["Apollo 12 Intrepid Oceanus Procellarum", "Apollo 12 lunar module landing site"],
+      ["Apollo 12 television camera", "Apollo 12 TV camera lunar surface"],
+      ["Apollo 12 Surveyor 3 Conrad", "Apollo 12 Bean Surveyor 3"],
+      ["Apollo 12 ascent stage", "Apollo 12 passive seismometer"],
+      ["Apollo 12 ALSEP", "Apollo 12 lunar surface experiments package"]
+    ]
+  },
+  "apollo15-lm": {
+    "card": ["Apollo 15 lunar module Falcon", "Apollo 15 LM Falcon Hadley"],
+    "events": [
+      ["Apollo 15 launch", "Apollo 15 liftoff Saturn V"],
+      ["Apollo 15 Hadley Apennine", "Apollo 15 Falcon landing site"],
+      ["Apollo 15 lunar roving vehicle", "Apollo 15 rover Irwin"],
+      ["Apollo 15 Scott hammer feather", "Apollo 15 David Scott lunar surface"],
+      ["Apollo 15 ascent stage Falcon", "Apollo 15 command module Endeavour"],
+      ["Apollo 15 ALSEP", "Apollo 15 heat flow experiment"]
+    ]
+  },
+  "mars-pathfinder": {
+    "card": ["Mars Pathfinder Sojourner rover", "Sojourner rover Mars"],
+    "events": [
+      ["Mars Pathfinder launch Delta II", "Mars Pathfinder liftoff"],
+      ["Mars Pathfinder airbag", "Mars Pathfinder airbags test"],
+      ["Sojourner rover ramp", "Sojourner rover Yogi rock"],
+      ["Mars Pathfinder Ares Vallis", "Mars Pathfinder rocks Twin Peaks"],
+      ["Carl Sagan Memorial Station", "Mars Pathfinder lander panorama"]
+    ]
+  },
+  "kepler": {
+    "card": ["Kepler space telescope", "Kepler spacecraft artist concept"],
+    "events": [
+      ["Kepler launch Delta II", "Kepler liftoff"],
+      ["Kepler exoplanets discovered 2010", "Kepler planet transit"],
+      ["Kepler-9 planetary system", "Kepler-9"],
+      ["Kepler-11 six planets", "Kepler-11"],
+      ["Kepler reaction wheel", "Kepler spacecraft reaction wheels"],
+      ["K2 mission Kepler sunlight", "Kepler K2 second light"],
+      ["Kepler retirement", "Kepler legacy planets"]
+    ]
+  },
+  "surveyor3": {
+    "card": ["Surveyor 3 Moon", "Surveyor 3 spacecraft"],
+    "events": [
+      ["Surveyor 3 launch Atlas Centaur", "Atlas Centaur AC-12"],
+      ["Surveyor 3 footpad", "Surveyor 3 lander leg"],
+      ["Surveyor 3 lunar surface image", "Surveyor 3 Oceanus Procellarum"],
+      ["Surveyor 3 surface sampler trench", "Surveyor 3 scoop"],
+      ["Surveyor spacecraft model", "Surveyor lunar lander"],
+      ["Apollo 12 Surveyor 3 Intrepid", "Surveyor 3 camera returned Earth"]
+    ]
+  },
+  "viking1": {
+    "card": ["Viking 1 lander", "Viking lander Mars"],
+    "events": [
+      ["Viking 1 launch Titan Centaur", "Viking launch 1975"],
+      ["Viking orbiter", "Viking 1 orbiter Mars"],
+      ["Chryse Planitia Viking orbiter", "Viking 1 landing site orbiter image"],
+      ["Viking 1 first image Mars surface", "Viking 1 lander Chryse Planitia"],
+      ["Viking lander sampler arm trench", "Viking biology experiment"],
+      ["Viking orbiter mosaic Mars", "Viking orbiter Valles Marineris"],
+      ["Viking 1 lander panorama", "Viking lander color image"],
+      ["Viking 1 lander sunset", "Viking lander Mars surface"]
+    ]
+  },
+  "near-shoemaker": {
+    "card": ["NEAR Shoemaker spacecraft", "NEAR spacecraft Eros"],
+    "events": [
+      ["NEAR launch Delta", "NEAR Shoemaker launch 1996"],
+      ["asteroid Mathilde NEAR", "253 Mathilde"],
+      ["NEAR Earth flyby", "NEAR Earth image 1998"],
+      ["NEAR spacecraft artist", "NEAR Shoemaker artist concept"],
+      ["Eros NEAR flyby 1998", "asteroid Eros 1998"],
+      ["Eros NEAR orbit", "433 Eros mosaic"],
+      ["Eugene Shoemaker", "Gene Shoemaker geologist"],
+      ["NEAR landing Eros", "Eros surface close up"],
+      ["Eros NEAR final image", "Eros boulders"]
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🪐%3C/text%3E%3C/svg%3E" />
+  <title>Cosmic Tales</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <canvas id="scene" aria-label="3D solar system"></canvas>
+
+  <div id="loader" role="status">
+    <div class="loader-orbit"><span></span></div>
+    <p id="loader-text">Preparing launch…</p>
+    <div class="loader-bar"><div id="loader-fill"></div></div>
+  </div>
+
+  <header id="header">
+    <button class="brand glass" id="home-btn" aria-label="Back to solar system">
+      <span class="brand-dot"></span><span id="app-name"></span>
+    </button>
+    <nav class="filters glass" id="filters" aria-label="Destinations"></nav>
+    <div class="right">
+      <div class="search glass">
+        <input id="search" type="search" placeholder="Search machines…" autocomplete="off" aria-label="Search machines" />
+        <ul id="suggestions" role="listbox"></ul>
+      </div>
+      <button id="sound-btn" class="icon-btn" aria-label="Toggle sound">🔇</button>
+    </div>
+  </header>
+
+  <div id="hint" class="hint">Drag to orbit · Scroll to zoom · Click a glowing machine</div>
+  <div id="tooltip" class="tooltip"></div>
+
+  <!-- Machines at the chosen destination: a horizontal glass bar of names along the bottom -->
+  <nav id="machine-bar" class="glass" aria-labelledby="machine-bar-title" hidden>
+    <span id="machine-bar-title" class="mb-title"></span>
+    <ul id="machine-bar-list"></ul>
+    <button class="icon-btn mb-close" data-close aria-label="Close">✕</button>
+  </nav>
+
+  <button id="credits-btn" aria-controls="credits-panel">Sources</button>
+  <aside id="credits-panel" class="panel" aria-label="Sources" hidden>
+    <div class="panel-head"><h2 id="credits-title">Sources</h2><button class="icon-btn" data-close aria-label="Close">✕</button></div>
+    <p class="intro" id="credits-intro"></p>
+    <ul id="credits-list"></ul>
+  </aside>
+
+  <div id="card-layer" class="layer" hidden></div>
+  <div id="timeline-layer" class="layer" hidden></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

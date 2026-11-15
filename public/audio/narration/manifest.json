@@ -1,0 +1,960 @@
+{
+ "engine": "Kokoro-82M (hexgrad/kokoro, Apache-2.0)",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "generated": "2026-11-15",
+ "lines": {
+  "Launch day for the Apollo 11 Lunar Module, Eagle, on 16 July 1969.": {
+   "src": "/audio/narration/6c290e6810d04c26.mp3",
+   "dur": 6.38
+  },
+  "Liftoff!": {
+   "src": "/audio/narration/d153609503bc354c.mp3",
+   "dur": 0.92
+  },
+  "Eagle left Earth on top of a giant Saturn 5 rocket.": {
+   "src": "/audio/narration/a6ffa2f95a22b550.mp3",
+   "dur": 3.48
+  },
+  "It launched from Cape Canaveral, United States.": {
+   "src": "/audio/narration/5bc662907d011219.mp3",
+   "dur": 2.67
+  },
+  "Its mass was 15103 kilograms.": {
+   "src": "/audio/narration/f5792b41f48020a0.mp3",
+   "dur": 3.35
+  },
+  "Arrival time for the Apollo 11 Lunar Module, Eagle, on 20 July 1969.": {
+   "src": "/audio/narration/2f71ee2c73ed9e9c.mp3",
+   "dur": 6.46
+  },
+  "The Eagle has landed.": {
+   "src": "/audio/narration/f5512f6f8686eead.mp3",
+   "dur": 1.43
+  },
+  "Eagle touched down at 20 hours, 17 minutes and 40 seconds, Universal Time.": {
+   "src": "/audio/narration/28bd373e5cc77990.mp3",
+   "dur": 5.44
+  },
+  "Armstrong radioed, Houston, Tranquility Base here, the Eagle has landed.": {
+   "src": "/audio/narration/d3ca96097e116ffe.mp3",
+   "dur": 4.48
+  },
+  "The landing site was Mare Tranquilitatis, Sea of Tranquility.": {
+   "src": "/audio/narration/9490a5eec2902e29.mp3",
+   "dur": 3.71
+  },
+  "The crew were Neil A. Armstrong and Edwin E. Buzz Aldrin Junior.": {
+   "src": "/audio/narration/5517a5d42a367f74.mp3",
+   "dur": 4.12
+  },
+  "A discovery for the Apollo 11 Lunar Module, Eagle, on 21 July 1969.": {
+   "src": "/audio/narration/3ab628f91339b186.mp3",
+   "dur": 6.46
+  },
+  "One small step.": {
+   "src": "/audio/narration/16935abe7e3b8d98.mp3",
+   "dur": 1.17
+  },
+  "Armstrong stepped onto the Moon, That's one small step for man, one giant leap for mankind.": {
+   "src": "/audio/narration/7d0c6655b04432c5.mp3",
+   "dur": 5.74
+  },
+  "The astronauts set up the Early Apollo Surface Experiments Package and collected 21.55 kilograms of lunar rock and soil.": {
+   "src": "/audio/narration/24a8c5755251ea33.mp3",
+   "dur": 8.87
+  },
+  "They walked about 250 meters.": {
+   "src": "/audio/narration/e4e0a549419bcf19.mp3",
+   "dur": 2.35
+  },
+  "A milestone for the Apollo 11 Lunar Module, Eagle, on 21 July 1969.": {
+   "src": "/audio/narration/94536bd958491a96.mp3",
+   "dur": 6.59
+  },
+  "Leaving the Moon.": {
+   "src": "/audio/narration/4e4cf035022b2788.mp3",
+   "dur": 1.15
+  },
+  "After 21 hours, 36 minutes on the surface, the top half of Eagle lifted off.": {
+   "src": "/audio/narration/0956df21d0667a5c.mp3",
+   "dur": 5.57
+  },
+  "The descent stage stayed behind on the Moon.": {
+   "src": "/audio/narration/ab94c3cc5c7cf334.mp3",
+   "dur": 2.67
+  },
+  "The final chapter for the Apollo 11 Lunar Module, Eagle, on 27 August 1969.": {
+   "src": "/audio/narration/fde62c993fd64311.mp3",
+   "dur": 6.98
+  },
+  "Science package goes quiet.": {
+   "src": "/audio/narration/a8b37f09bee6499b.mp3",
+   "dur": 1.77
+  },
+  "The Early Apollo Surface Experiments Package stopped accepting commands from Earth and the experiment ended.": {
+   "src": "/audio/narration/15bb7ea10715bc6b.mp3",
+   "dur": 6.95
+  },
+  "The instrument was the EASEP, seismometer and dust detector.": {
+   "src": "/audio/narration/721e4a3be7cd432d.mp3",
+   "dur": 3.63
+  },
+  "Launch day for the Apollo 12 Lunar Module, Intrepid, on 14 November 1969.": {
+   "src": "/audio/narration/b9fca245a1176dec.mp3",
+   "dur": 6.42
+  },
+  "Intrepid launched toward the Moon on a Saturn 5 rocket.": {
+   "src": "/audio/narration/31cd6421ddd98d3a.mp3",
+   "dur": 3.31
+  },
+  "Its mass was 15235 kilograms.": {
+   "src": "/audio/narration/6f3f778083934c25.mp3",
+   "dur": 3.8
+  },
+  "Arrival time for the Apollo 12 Lunar Module, Intrepid, on 19 November 1969.": {
+   "src": "/audio/narration/217b9c65cc53c8f1.mp3",
+   "dur": 6.68
+  },
+  "Pinpoint landing.": {
+   "src": "/audio/narration/eac190130b0b3f68.mp3",
+   "dur": 1.22
+  },
+  "Intrepid landed within about 180 meters of the Surveyor 3 spacecraft, which had landed on April 20, 1967.": {
+   "src": "/audio/narration/2e70420e2be84c8d.mp3",
+   "dur": 9.13
+  },
+  "The landing site was Oceanus Procellarum.": {
+   "src": "/audio/narration/5b3d1c7230ce907f.mp3",
+   "dur": 2.69
+  },
+  "The crew were Charles P. Pete Conrad and Alan L. Bean.": {
+   "src": "/audio/narration/f74980715b5bb352.mp3",
+   "dur": 3.69
+  },
+  "Uh-oh! A tricky moment for the Apollo 12 Lunar Module, Intrepid, on 19 November 1969.": {
+   "src": "/audio/narration/2d62b8b2056b54fe.mp3",
+   "dur": 7.36
+  },
+  "Oops, camera versus Sun.": {
+   "src": "/audio/narration/83a6e7c52addb4dd.mp3",
+   "dur": 1.58
+  },
+  "The T V camera was accidentally pointed at the Sun while being set up.": {
+   "src": "/audio/narration/d12462c407b0955d.mp3",
+   "dur": 4.42
+  },
+  "Its vidicon tube was damaged and the camera stopped working.": {
+   "src": "/audio/narration/369ba7d4920fc3da.mp3",
+   "dur": 3.41
+  },
+  "A discovery for the Apollo 12 Lunar Module, Intrepid, on 20 November 1969.": {
+   "src": "/audio/narration/31a6bed9c5e1fd17.mp3",
+   "dur": 6.29
+  },
+  "Visiting an old robot.": {
+   "src": "/audio/narration/84258f884edbd3cc.mp3",
+   "dur": 1.64
+  },
+  "On their second moonwalk, the astronauts visited Surveyor 3 and brought back about 10 kilograms of its parts for study on Earth.": {
+   "src": "/audio/narration/be68e43bcb873ba7.mp3",
+   "dur": 7.57
+  },
+  "In total they collected 34.35 kilograms of rock and soil.": {
+   "src": "/audio/narration/e83849fd6dcf34c6.mp3",
+   "dur": 4.8
+  },
+  "A milestone for the Apollo 12 Lunar Module, Intrepid, on 20 November 1969.": {
+   "src": "/audio/narration/8a40378c38c1902d.mp3",
+   "dur": 6.4
+  },
+  "The first artificial moonquake.": {
+   "src": "/audio/narration/7044daff14a47754.mp3",
+   "dur": 1.88
+  },
+  "After the crew left, the ascent stage was deliberately crashed into the Moon about 60 kilometres from the seismic station, creating the first recorded artificial moonquake.": {
+   "src": "/audio/narration/869c80d7fb9a1500.mp3",
+   "dur": 10.52
+  },
+  "The impact point was 3.94 degrees south, 338.80 degrees east.": {
+   "src": "/audio/narration/08032eb690c173e5.mp3",
+   "dur": 6.72
+  },
+  "The final chapter for the Apollo 12 Lunar Module, Intrepid, on 30 September 1977.": {
+   "src": "/audio/narration/8afbd7c0f8e61df3.mp3",
+   "dur": 6.85
+  },
+  "Station shut down.": {
+   "src": "/audio/narration/916dccb93f64c473.mp3",
+   "dur": 1.37
+  },
+  "The Apollo Lunar Surface Experiments Package science station was shut down along with the other ALSEP stations.": {
+   "src": "/audio/narration/fb5ac7da0db36d64.mp3",
+   "dur": 7.04
+  },
+  "The instrument was the ALSEP central station.": {
+   "src": "/audio/narration/6728acc7ce9f0339.mp3",
+   "dur": 2.77
+  },
+  "Launch day for the Apollo 15 Lunar Module, Falcon, on 26 July 1971.": {
+   "src": "/audio/narration/b68831fe9caaa0b2.mp3",
+   "dur": 6.49
+  },
+  "Falcon launched on a Saturn 5, carrying a Lunar Roving Vehicle folded inside.": {
+   "src": "/audio/narration/b612ec549394d529.mp3",
+   "dur": 5.23
+  },
+  "Its mass was 16430 kilograms.": {
+   "src": "/audio/narration/b7d37867b2c4f7fa.mp3",
+   "dur": 3.58
+  },
+  "Arrival time for the Apollo 15 Lunar Module, Falcon, on 30 July 1971.": {
+   "src": "/audio/narration/3855ff15f835593e.mp3",
+   "dur": 6.44
+  },
+  "Landing by the mountains.": {
+   "src": "/audio/narration/9e48660b022019d5.mp3",
+   "dur": 1.54
+  },
+  "Falcon landed at the foot of the Apennine mountain range.": {
+   "src": "/audio/narration/79acfb5836cf8f65.mp3",
+   "dur": 3.29
+  },
+  "The landing site was Mare Imbrium.": {
+   "src": "/audio/narration/446e7801f1300fe7.mp3",
+   "dur": 2.05
+  },
+  "The crew were David R. Scott and James B. Irwin.": {
+   "src": "/audio/narration/e7ab3e519aef6e39.mp3",
+   "dur": 3.43
+  },
+  "A discovery for the Apollo 15 Lunar Module, Falcon, on 31 July 1971.": {
+   "src": "/audio/narration/85eaeeef6b25872c.mp3",
+   "dur": 6.74
+  },
+  "First drive on the Moon.": {
+   "src": "/audio/narration/8c19fa9c1582ad38.mp3",
+   "dur": 1.49
+  },
+  "The rover was unloaded and driven for the first time.": {
+   "src": "/audio/narration/842c9318993b833d.mp3",
+   "dur": 3.26
+  },
+  "It was the first vehicle of its kind used on the Moon and worked very well.": {
+   "src": "/audio/narration/9cdb9303ea651f41.mp3",
+   "dur": 4.25
+  },
+  "The first drive went 10.3 kilometres to Hadley Rille.": {
+   "src": "/audio/narration/b7f7475903b16428.mp3",
+   "dur": 3.61
+  },
+  "A discovery for the Apollo 15 Lunar Module, Falcon, on 2 August 1971.": {
+   "src": "/audio/narration/00c44a93a1722648.mp3",
+   "dur": 6.25
+  },
+  "Hammer and feather.": {
+   "src": "/audio/narration/242fdf24691897e2.mp3",
+   "dur": 1.17
+  },
+  "Scott dropped a hammer and a feather on live T V.": {
+   "src": "/audio/narration/cb56fac2cd1aaea6.mp3",
+   "dur": 3.2
+  },
+  "In the Moon's vacuum they fell at the same rate!": {
+   "src": "/audio/narration/675ca77beb4ceb78.mp3",
+   "dur": 2.73
+  },
+  "The samples came to 77.31 kilograms in total.": {
+   "src": "/audio/narration/e266449e9f3919e1.mp3",
+   "dur": 4.05
+  },
+  "The total distance driven was 27.9 kilometres.": {
+   "src": "/audio/narration/54b242d012a85759.mp3",
+   "dur": 3.95
+  },
+  "A milestone for the Apollo 15 Lunar Module, Falcon, on 3 August 1971.": {
+   "src": "/audio/narration/0050caa9f4a5b6a8.mp3",
+   "dur": 6.36
+  },
+  "Ascent stage crashes.": {
+   "src": "/audio/narration/721f10b7e1d686c7.mp3",
+   "dur": 1.47
+  },
+  "After the crew docked with the command module, the ascent stage was released and hit the Moon about 2 hours later.": {
+   "src": "/audio/narration/b3a55d7b789c47e0.mp3",
+   "dur": 6.74
+  },
+  "The impact point was 26.36 degrees north, 0.25 degrees east.": {
+   "src": "/audio/narration/d5cf3786a2f29ddb.mp3",
+   "dur": 6.23
+  },
+  "The final chapter for the Apollo 15 Lunar Module, Falcon, on 30 September 1977.": {
+   "src": "/audio/narration/1448165655e740fd.mp3",
+   "dur": 6.93
+  },
+  "Launch day for Mars Pathfinder and Sojourner, on 4 December 1996.": {
+   "src": "/audio/narration/489e865357431e41.mp3",
+   "dur": 5.1
+  },
+  "Pathfinder launched carrying a lander and a little rover called Sojourner.": {
+   "src": "/audio/narration/ff6de753d6bc4c52.mp3",
+   "dur": 4.18
+  },
+  "The rocket was the Delta 2 79 25.": {
+   "src": "/audio/narration/0f2a917f050ca6ad.mp3",
+   "dur": 3.43
+  },
+  "It launched from Cape Canaveral Air Force Station, Florida, USA.": {
+   "src": "/audio/narration/8a3af6dabb1f61f6.mp3",
+   "dur": 4.12
+  },
+  "Arrival time for Mars Pathfinder and Sojourner, on 4 July 1997.": {
+   "src": "/audio/narration/4778ff8a166e6bb7.mp3",
+   "dur": 5.55
+  },
+  "Bouncing onto Mars.": {
+   "src": "/audio/narration/81c717c78be266d3.mp3",
+   "dur": 1.43
+  },
+  "A parachute slowed it, then giant airbags cushioned the crash.": {
+   "src": "/audio/narration/9c253599cba94fbf.mp3",
+   "dur": 3.56
+  },
+  "Pathfinder hit at about 14 metres per second and bounced about 15 times, up to 15 meters high!": {
+   "src": "/audio/narration/a570e982ffd8af50.mp3",
+   "dur": 6.93
+  },
+  "The landing site was Ares Vallis.": {
+   "src": "/audio/narration/5f9a658bcb1917e7.mp3",
+   "dur": 2.11
+  },
+  "The airbag size was about 5.8 meters.": {
+   "src": "/audio/narration/37d2dcefcefee71e.mp3",
+   "dur": 3.18
+  },
+  "It was the first airbag landing on Mars.": {
+   "src": "/audio/narration/2779bb5876eac864.mp3",
+   "dur": 2.52
+  },
+  "A milestone for Mars Pathfinder and Sojourner, on 5 July 1997.": {
+   "src": "/audio/narration/176384aff09d4f78.mp3",
+   "dur": 5.42
+  },
+  "Sojourner rolls out.": {
+   "src": "/audio/narration/fed2d33cc4a26237.mp3",
+   "dur": 1.41
+  },
+  "On sol 2, Sojourner stood up to its full height of about 30 centimetres and rolled down the lander's ramp.": {
+   "src": "/audio/narration/8cb8d8d51e39f3f3.mp3",
+   "dur": 6.53
+  },
+  "The rover's mass was 10.6 kilograms.": {
+   "src": "/audio/narration/2db57ca18a650c30.mp3",
+   "dur": 2.73
+  },
+  "It was named after Sojourner Truth.": {
+   "src": "/audio/narration/566976032e845633.mp3",
+   "dur": 2.22
+  },
+  "A discovery for Mars Pathfinder and Sojourner, during the mission, in 1997.": {
+   "src": "/audio/narration/27bf5608444c2323.mp3",
+   "dur": 5.72
+  },
+  "Clues of ancient water.": {
+   "src": "/audio/narration/90fece03cbe34520.mp3",
+   "dur": 1.51
+  },
+  "Rounded pebbles suggested water once flowed here.": {
+   "src": "/audio/narration/80226561770ab158.mp3",
+   "dur": 2.82
+  },
+  "It also found magnetic dust, dust devils and water-ice clouds.": {
+   "src": "/audio/narration/2a08c1ba13145c10.mp3",
+   "dur": 4.1
+  },
+  "There were more than 15 rock analyses.": {
+   "src": "/audio/narration/9989baf11bb4abe0.mp3",
+   "dur": 2.33
+  },
+  "Here's the big idea. Mars may once have been warmer and wetter.": {
+   "src": "/audio/narration/7703aecb3a5ab189.mp3",
+   "dur": 3.71
+  },
+  "The final chapter for Mars Pathfinder and Sojourner, on 27 September 1997.": {
+   "src": "/audio/narration/9e430a84f7ca329d.mp3",
+   "dur": 6.42
+  },
+  "Final transmission.": {
+   "src": "/audio/narration/f878b1cb9362c32a.mp3",
+   "dur": 1.32
+  },
+  "Pathfinder sent its last data after returning about 2.3 billion bits of information.": {
+   "src": "/audio/narration/9f5da168952cbabc.mp3",
+   "dur": 6.08
+  },
+  "There were more than 16,500 lander images.": {
+   "src": "/audio/narration/7eebf2f2def2944d.mp3",
+   "dur": 3.54
+  },
+  "There were 550 rover images.": {
+   "src": "/audio/narration/d0d7b0314c6c4dd5.mp3",
+   "dur": 2.45
+  },
+  "Launch day for the Kepler Space Telescope, on 6 March 2009.": {
+   "src": "/audio/narration/c49dfc2cb285a128.mp3",
+   "dur": 4.46
+  },
+  "Kepler launched with the largest digital camera sent to space at that time, ready to stare at 150,000 stars.": {
+   "src": "/audio/narration/95229ad2c15755e2.mp3",
+   "dur": 7.85
+  },
+  "The mirror measured 1.4 meters.": {
+   "src": "/audio/narration/880adf27fb09ebf0.mp3",
+   "dur": 2.15
+  },
+  "Its target was the constellation Cygnus.": {
+   "src": "/audio/narration/aac70cf52c55358a.mp3",
+   "dur": 2.47
+  },
+  "A discovery for the Kepler Space Telescope, in January 2010.": {
+   "src": "/audio/narration/78298e4346c619d4.mp3",
+   "dur": 4.14
+  },
+  "First five planets.": {
+   "src": "/audio/narration/963507fcb5f0917d.mp3",
+   "dur": 1.41
+  },
+  "In its first six weeks, Kepler found five exoplanets, Kepler 4b, 5b, 6b, 7b and 8b.": {
+   "src": "/audio/narration/77cd42474e3098ee.mp3",
+   "dur": 7.68
+  },
+  "A discovery for the Kepler Space Telescope, in April 2010.": {
+   "src": "/audio/narration/003f9912636e319f.mp3",
+   "dur": 3.97
+  },
+  "A family of planets.": {
+   "src": "/audio/narration/5f4f61ffe0aa73a1.mp3",
+   "dur": 1.41
+  },
+  "Kepler 9 became the first confirmed system with more than one planet crossing the same star.": {
+   "src": "/audio/narration/fb800037b3e74158.mp3",
+   "dur": 5.76
+  },
+  "It surveyed more than 156,000 stars.": {
+   "src": "/audio/narration/c67ea143b2af0b60.mp3",
+   "dur": 3.26
+  },
+  "A discovery for the Kepler Space Telescope, in February 2011.": {
+   "src": "/audio/narration/42c1727a107dd864.mp3",
+   "dur": 4.31
+  },
+  "Six worlds at Kepler 11.": {
+   "src": "/audio/narration/3897e4c37e7020ee.mp3",
+   "dur": 1.96
+  },
+  "A yellow dwarf about 2,000 light years away had six planets, all bigger than Earth.": {
+   "src": "/audio/narration/1f29c95b7a455298.mp3",
+   "dur": 5.25
+  },
+  "Uh-oh! A tricky moment for the Kepler Space Telescope, in May 2013.": {
+   "src": "/audio/narration/c7ef6aee0a0db547.mp3",
+   "dur": 4.76
+  },
+  "A wheel breaks.": {
+   "src": "/audio/narration/c00b2c32844c3035.mp3",
+   "dur": 1.09
+  },
+  "Kepler lost the second of its four reaction wheels and could no longer point steadily, ending the original mission.": {
+   "src": "/audio/narration/563b3efd4ceeb1ca.mp3",
+   "dur": 6.63
+  },
+  "It needed 3 wheels.": {
+   "src": "/audio/narration/5089f0fae924ddae.mp3",
+   "dur": 1.41
+  },
+  "It had 2 left.": {
+   "src": "/audio/narration/485d301aeca928e2.mp3",
+   "dur": 1.19
+  },
+  "A milestone for the Kepler Space Telescope, after May 2013.": {
+   "src": "/audio/narration/b7806e50e6b071ab.mp3",
+   "dur": 4.33
+  },
+  "K 2, steering with sunlight.": {
+   "src": "/audio/narration/ed23278d1f1f027e.mp3",
+   "dur": 1.86
+  },
+  "Engineers used the pressure of sunlight to keep Kepler pointed, like a kayak steering into the current.": {
+   "src": "/audio/narration/bd73bebc210e9304.mp3",
+   "dur": 6.06
+  },
+  "K 2 completed 19 campaigns instead of the 10 expected.": {
+   "src": "/audio/narration/b064c6ea63dbc9cf.mp3",
+   "dur": 4.25
+  },
+  "It surveyed more than 500,000 stars.": {
+   "src": "/audio/narration/448af6d5b91256f5.mp3",
+   "dur": 2.77
+  },
+  "The final chapter for the Kepler Space Telescope, on 30 October 2018.": {
+   "src": "/audio/narration/0bc5ac0a27d2f6a5.mp3",
+   "dur": 5.1
+  },
+  "Retired.": {
+   "src": "/audio/narration/c4648406b5f92737.mp3",
+   "dur": 0.94
+  },
+  "After running low on fuel, Kepler was retired.": {
+   "src": "/audio/narration/a97361b56beff569.mp3",
+   "dur": 3.03
+  },
+  "Scientists think 20 to 50 percent of stars may have small, possibly rocky planets in their habitable zones.": {
+   "src": "/audio/narration/a31f9da4136b29e7.mp3",
+   "dur": 7.02
+  },
+  "As for its legacy, it passed the torch to TESS.": {
+   "src": "/audio/narration/a3c084826db7b6a9.mp3",
+   "dur": 2.88
+  },
+  "Launch day for Surveyor 3, on 17 April 1967.": {
+   "src": "/audio/narration/7f95a9b3b902d30e.mp3",
+   "dur": 4.54
+  },
+  "Surveyor 3 launched on an Atlas Centaur.": {
+   "src": "/audio/narration/7fedb0eec979cd02.mp3",
+   "dur": 2.77
+  },
+  "For the first time, a Surveyor carried a robot scoop that could dig into the Moon.": {
+   "src": "/audio/narration/9ecad83d9d4fc8b0.mp3",
+   "dur": 4.65
+  },
+  "The rocket was the Atlas Centaur, A C 12.": {
+   "src": "/audio/narration/0d20060713b4f304.mp3",
+   "dur": 2.94
+  },
+  "It launched from Cape Canaveral, Launch Complex 36B.": {
+   "src": "/audio/narration/76d90bfc3694ab5e.mp3",
+   "dur": 3.65
+  },
+  "Its mass was 997.9 kilograms.": {
+   "src": "/audio/narration/3cd3e0f97754fac1.mp3",
+   "dur": 3.63
+  },
+  "Uh-oh! A tricky moment for Surveyor 3, on 20 April 1967.": {
+   "src": "/audio/narration/7fc41f3edf12a7fe.mp3",
+   "dur": 4.95
+  },
+  "Boing! Boing! Landing.": {
+   "src": "/audio/narration/df7d4bd2d9a8521b.mp3",
+   "dur": 1.45
+  },
+  "Shiny rocks confused the landing radar, so the engine didn't switch off in time.": {
+   "src": "/audio/narration/eaab1640fa072c0d.mp3",
+   "dur": 4.8
+  },
+  "Surveyor 3 bounced twice, up to about 10 meters, before settling down safely.": {
+   "src": "/audio/narration/2198503459bd76e3.mp3",
+   "dur": 5.48
+  },
+  "Arrival time for Surveyor 3, on 20 April 1967.": {
+   "src": "/audio/narration/77f3e571b96eda3c.mp3",
+   "dur": 4.5
+  },
+  "Safe on the Moon.": {
+   "src": "/audio/narration/7b3f4f96a16a5553.mp3",
+   "dur": 1.17
+  },
+  "Surveyor 3 settled in Oceanus Procellarum.": {
+   "src": "/audio/narration/269aa53f57306592.mp3",
+   "dur": 3.14
+  },
+  "Less than an hour later, it began sending pictures home.": {
+   "src": "/audio/narration/e2b0dd47dab8a63d.mp3",
+   "dur": 3.24
+  },
+  "The landing site was 3 degrees south, 23.41 degrees west.": {
+   "src": "/audio/narration/3ec66f7e4e2ba637.mp3",
+   "dur": 4.84
+  },
+  "It sent 6,326 pictures.": {
+   "src": "/audio/narration/7cab945919059652.mp3",
+   "dur": 2.97
+  },
+  "A discovery for Surveyor 3, during the mission, in 1967.": {
+   "src": "/audio/narration/6db5d154174ae9da.mp3",
+   "dur": 4.65
+  },
+  "Moon dirt equals wet sand.": {
+   "src": "/audio/narration/14e2de312f6915c7.mp3",
+   "dur": 1.83
+  },
+  "The scoop dug four trenches and did bearing and impact tests.": {
+   "src": "/audio/narration/aef5294e8c919321.mp3",
+   "dur": 3.75
+  },
+  "The lunar soil felt like wet sand and was strong enough to hold an Apollo Lunar Module.": {
+   "src": "/audio/narration/6663c34cf464b73d.mp3",
+   "dur": 5.21
+  },
+  "The soil strength was about 98 kilopascals.": {
+   "src": "/audio/narration/b2f6567a484dfa5d.mp3",
+   "dur": 3.2
+  },
+  "A mission ending for Surveyor 3, on 4 May 1967.": {
+   "src": "/audio/narration/e6417320fcd58750.mp3",
+   "dur": 4.35
+  },
+  "Last contact.": {
+   "src": "/audio/narration/5fdd9db94ad4c334.mp3",
+   "dur": 1.24
+  },
+  "Mission control heard from Surveyor 3 for the last time.": {
+   "src": "/audio/narration/58f4580a70ddbf0b.mp3",
+   "dur": 3.35
+  },
+  "The mission ran from April 20 to May 4, 1967.": {
+   "src": "/audio/narration/aa18707477ec2488.mp3",
+   "dur": 4.22
+  },
+  "A milestone for Surveyor 3, in November 1969.": {
+   "src": "/audio/narration/b6e6474e081b6150.mp3",
+   "dur": 4.01
+  },
+  "Visitors from Apollo 12.": {
+   "src": "/audio/narration/4f68694b283ecda4.mp3",
+   "dur": 1.79
+  },
+  "Astronauts Charles Conrad Junior and Alan L. Bean landed about 180 meters away, walked over and brought back parts, including the soil scoop and the camera system.": {
+   "src": "/audio/narration/a8efe5d775ec8c82.mp3",
+   "dur": 11.41
+  },
+  "It had been on the Moon for nearly two and a half years before the visit.": {
+   "src": "/audio/narration/216a20b756e49bda.mp3",
+   "dur": 3.56
+  },
+  "Launch day for Viking 1, on 20 August 1975.": {
+   "src": "/audio/narration/e611bda84191b5dd.mp3",
+   "dur": 4.03
+  },
+  "Viking 1 launched with two parts, an orbiter to circle Mars and a lander to touch down.": {
+   "src": "/audio/narration/833ba9ab0d7565c8.mp3",
+   "dur": 5.67
+  },
+  "It was actually the second spacecraft built, the first one's batteries had been drained, so they swapped!": {
+   "src": "/audio/narration/83d0144982fb2898.mp3",
+   "dur": 5.95
+  },
+  "The rocket was the Titan 3 E Centaur.": {
+   "src": "/audio/narration/34d92ed3bca70d4c.mp3",
+   "dur": 2.43
+  },
+  "It launched from Cape Canaveral, Launch Complex 41.": {
+   "src": "/audio/narration/4e14e7d226217aec.mp3",
+   "dur": 3.41
+  },
+  "Its mass was 3,527 kilograms.": {
+   "src": "/audio/narration/afb95c991732d284.mp3",
+   "dur": 3.78
+  },
+  "Arrival time for Viking 1, on 19 June 1976.": {
+   "src": "/audio/narration/123432fd4cc1a9b1.mp3",
+   "dur": 4.42
+  },
+  "In orbit around Mars.": {
+   "src": "/audio/narration/c20b8dd27dab43ae.mp3",
+   "dur": 1.47
+  },
+  "After three course corrections, Viking 1 entered orbit around Mars.": {
+   "src": "/audio/narration/f61f1c8cdf6aea22.mp3",
+   "dur": 4.33
+  },
+  "Its first orbit was 1,500 by 50,300 kilometres.": {
+   "src": "/audio/narration/67094a4be2c7fc0e.mp3",
+   "dur": 5.44
+  },
+  "Uh-oh! A tricky moment for Viking 1, on 20 June 1976.": {
+   "src": "/audio/narration/b754dec26cd67e67.mp3",
+   "dur": 4.71
+  },
+  "Too bumpy to land!": {
+   "src": "/audio/narration/04965a5c9654a87b.mp3",
+   "dur": 1.26
+  },
+  "New photos showed the planned landing site in Chryse was rougher than expected, so scientists picked a new spot on the western slopes of Chryse Planitia.": {
+   "src": "/audio/narration/a6fcf16932f6e4d0.mp3",
+   "dur": 9.66
+  },
+  "The new target was Chryse Planitia, Golden Plain.": {
+   "src": "/audio/narration/13544b905a165c85.mp3",
+   "dur": 2.86
+  },
+  "Arrival time for Viking 1, on 20 July 1976.": {
+   "src": "/audio/narration/bb20d491a0e1a0eb.mp3",
+   "dur": 4.42
+  },
+  "Touchdown on Mars.": {
+   "src": "/audio/narration/4098e495f3d6cf21.mp3",
+   "dur": 1.28
+  },
+  "Viking Lander 1 set down safely, the first truly successful landing on Mars.": {
+   "src": "/audio/narration/eb27b64d84966e2a.mp3",
+   "dur": 5.29
+  },
+  "It started taking color photos and a 300-degree panorama right away.": {
+   "src": "/audio/narration/a487d1b9decc21c6.mp3",
+   "dur": 4.91
+  },
+  "The landing site was 22.483 degrees north, 47.94 degrees west.": {
+   "src": "/audio/narration/ae9ded806c7d09f6.mp3",
+   "dur": 6.59
+  },
+  "Temperatures ranged from minus 86 degrees Celsius to minus 33 degrees Celsius.": {
+   "src": "/audio/narration/80fa82a8ea452b88.mp3",
+   "dur": 6.14
+  },
+  "A discovery for Viking 1, on 28 July 1976.": {
+   "src": "/audio/narration/91f5acc6defbb3f3.mp3",
+   "dur": 4.44
+  },
+  "Scooping for life.": {
+   "src": "/audio/narration/181c8c906e403134.mp3",
+   "dur": 1.24
+  },
+  "The robot arm scooped the first soil samples into a biology lab.": {
+   "src": "/audio/narration/70b49f3d3ec842b7.mp3",
+   "dur": 4.27
+  },
+  "Some tests looked like a weak maybe, but the search for organic compounds came back negative.": {
+   "src": "/audio/narration/35309f3d7d96f4f3.mp3",
+   "dur": 5.7
+  },
+  "The soil also had lots of sulfur.": {
+   "src": "/audio/narration/e1c344daf443f5bc.mp3",
+   "dur": 2.26
+  },
+  "There were 4 samples.": {
+   "src": "/audio/narration/8dee1da024e423da.mp3",
+   "dur": 1.41
+  },
+  "No organics were found.": {
+   "src": "/audio/narration/6ac8c21f9fd71bcf.mp3",
+   "dur": 1.56
+  },
+  "A mission ending for Viking 1, on 7 August 1980.": {
+   "src": "/audio/narration/cb603e90fb3c6c64.mp3",
+   "dur": 3.99
+  },
+  "Orbiter switches off.": {
+   "src": "/audio/narration/4c3c3462c08e158f.mp3",
+   "dur": 1.41
+  },
+  "The orbiter ran out of attitude-control propellant on its 1,489th orbit and was shut down.": {
+   "src": "/audio/narration/b47126efb2c4a125.mp3",
+   "dur": 7.17
+  },
+  "It completed 1,489 orbits.": {
+   "src": "/audio/narration/223691667ecd6694.mp3",
+   "dur": 3.14
+  },
+  "A milestone for Viking 1, in January 1982.": {
+   "src": "/audio/narration/e30b0144cf0d20a8.mp3",
+   "dur": 3.78
+  },
+  "A new name.": {
+   "src": "/audio/narration/e010cd48ef827529.mp3",
+   "dur": 0.96
+  },
+  "The lander was renamed the Thomas Mutch Memorial Station, honoring the leader of the Viking imaging team.": {
+   "src": "/audio/narration/bb9042bbaf0ec9c5.mp3",
+   "dur": 6.38
+  },
+  "It was named after Thomas A. Mutch, 1931 to 1980.": {
+   "src": "/audio/narration/b5df6a8ce0fb5fd3.mp3",
+   "dur": 4.82
+  },
+  "The final chapter for Viking 1, on 11 November 1982.": {
+   "src": "/audio/narration/2a720dab6eae4f44.mp3",
+   "dur": 4.42
+  },
+  "Silence.": {
+   "src": "/audio/narration/ca2241a8fd2171df.mp3",
+   "dur": 0.9
+  },
+  "A faulty command sent from Earth cut off communications.": {
+   "src": "/audio/narration/89e29c6af149dee0.mp3",
+   "dur": 3.33
+  },
+  "Attempts to reconnect failed.": {
+   "src": "/audio/narration/76ec737cb0dc6042.mp3",
+   "dur": 1.73
+  },
+  "Launch day for NEAR Shoemaker, on 17 February 1996.": {
+   "src": "/audio/narration/c21cc3968e040c46.mp3",
+   "dur": 4.46
+  },
+  "NEAR launched as the very first mission of NASA's low-cost Discovery program.": {
+   "src": "/audio/narration/571925ed811b1665.mp3",
+   "dur": 5.01
+  },
+  "The rocket was the Delta 79 25 dash 8.": {
+   "src": "/audio/narration/53b04b958a1a99cc.mp3",
+   "dur": 3.71
+  },
+  "It launched from Cape Canaveral, Launch Complex 17B.": {
+   "src": "/audio/narration/37d2e841b4ef5312.mp3",
+   "dur": 3.56
+  },
+  "Its mass was 805 kilograms.": {
+   "src": "/audio/narration/56147acd8f429a16.mp3",
+   "dur": 2.58
+  },
+  "A discovery for NEAR Shoemaker, on 27 June 1997.": {
+   "src": "/audio/narration/d4d2e8fad758e1eb.mp3",
+   "dur": 4.39
+  },
+  "Hello, Mathilde.": {
+   "src": "/audio/narration/13f002521fe6c59e.mp3",
+   "dur": 1.24
+  },
+  "On the way, NEAR zipped past asteroid 253 Mathilde.": {
+   "src": "/audio/narration/7890c470ac8adfbd.mp3",
+   "dur": 4.12
+  },
+  "It's covered in craters and less dense than expected.": {
+   "src": "/audio/narration/e9330fd878e1dcc7.mp3",
+   "dur": 3.09
+  },
+  "The closest approach was about 1,200 kilometres.": {
+   "src": "/audio/narration/83b3306a94a34705.mp3",
+   "dur": 3.93
+  },
+  "The flyby lasted 25 minutes.": {
+   "src": "/audio/narration/88ac8ab0809e7d37.mp3",
+   "dur": 2.28
+  },
+  "A milestone for NEAR Shoemaker, on 23 January 1998.": {
+   "src": "/audio/narration/f125a3923c7f1cc8.mp3",
+   "dur": 4.52
+  },
+  "Slingshot past Earth.": {
+   "src": "/audio/narration/18e8d7f826b1be70.mp3",
+   "dur": 1.41
+  },
+  "NEAR flew by Earth for a gravity assist toward Eros.": {
+   "src": "/audio/narration/e3ac2b82655d34e5.mp3",
+   "dur": 3.22
+  },
+  "The closest approach was about 540 kilometres.": {
+   "src": "/audio/narration/a07acd8fffb9b7ab.mp3",
+   "dur": 3.65
+  },
+  "Uh-oh! A tricky moment for NEAR Shoemaker, on 20 December 1998.": {
+   "src": "/audio/narration/a940d7defc8a69f5.mp3",
+   "dur": 4.95
+  },
+  "Engine burn aborted.": {
+   "src": "/audio/narration/61e935d051d572d4.mp3",
+   "dur": 1.47
+  },
+  "An engine burn stopped early, so NEAR couldn't meet Eros on time.": {
+   "src": "/audio/narration/d81f7ed57e448cff.mp3",
+   "dur": 3.86
+  },
+  "Engineers switched to a backup plan.": {
+   "src": "/audio/narration/9310064216bd6fd6.mp3",
+   "dur": 2.11
+  },
+  "The delay was about a year.": {
+   "src": "/audio/narration/0874591e8ddafa99.mp3",
+   "dur": 1.77
+  },
+  "A discovery for NEAR Shoemaker, on 23 December 1998.": {
+   "src": "/audio/narration/07db709047e0f914.mp3",
+   "dur": 4.42
+  },
+  "First look at Eros.": {
+   "src": "/audio/narration/6ddcb6606644451c.mp3",
+   "dur": 1.45
+  },
+  "NEAR flew past Eros and found it was smaller than expected, with two craters and a long ridge.": {
+   "src": "/audio/narration/74b088f93a23c5e1.mp3",
+   "dur": 6.04
+  },
+  "The distance was about 3,827 kilometres.": {
+   "src": "/audio/narration/655b27284c19e6d5.mp3",
+   "dur": 4.2
+  },
+  "Arrival time for NEAR Shoemaker, on 14 February 2000.": {
+   "src": "/audio/narration/dd7395bc07b1d095.mp3",
+   "dur": 4.33
+  },
+  "First asteroid orbiter!": {
+   "src": "/audio/narration/672aef50ae8487f2.mp3",
+   "dur": 1.56
+  },
+  "NEAR went into orbit around Eros, the first human-made object to orbit an asteroid.": {
+   "src": "/audio/narration/d2f86405f7114767.mp3",
+   "dur": 5.61
+  },
+  "Its orbit was about 321 by 366 kilometres.": {
+   "src": "/audio/narration/683c10f33630bc93.mp3",
+   "dur": 5.12
+  },
+  "A milestone for NEAR Shoemaker, on 14 March 2000.": {
+   "src": "/audio/narration/25b0938708b851f2.mp3",
+   "dur": 3.93
+  },
+  "Renamed NEAR Shoemaker.": {
+   "src": "/audio/narration/2114b1f069debd7a.mp3",
+   "dur": 1.49
+  },
+  "NASA renamed the spacecraft after geologist Eugene M. Shoemaker.": {
+   "src": "/audio/narration/7269f824ac373b2e.mp3",
+   "dur": 4.61
+  },
+  "It was named after Eugene M. Shoemaker, 1928 to 1997.": {
+   "src": "/audio/narration/b7c10d15b1051e5f.mp3",
+   "dur": 5.38
+  },
+  "Arrival time for NEAR Shoemaker, on 12 February 2001.": {
+   "src": "/audio/narration/23809a28b6ebafc6.mp3",
+   "dur": 4.35
+  },
+  "Landing on an asteroid.": {
+   "src": "/audio/narration/7d7ea791251d96d6.mp3",
+   "dur": 1.54
+  },
+  "NEAR wasn't built to land, but it gently touched down at 6.4 kilometres per hour, and survived!": {
+   "src": "/audio/narration/a8a69b997d3728b8.mp3",
+   "dur": 6.42
+  },
+  "It kept sending data for about two weeks.": {
+   "src": "/audio/narration/f1fe5f8bf40bbb27.mp3",
+   "dur": 2.28
+  },
+  "It took 69 photos on the way down.": {
+   "src": "/audio/narration/7a6a685bb8ef6968.mp3",
+   "dur": 2.54
+  },
+  "The final chapter for NEAR Shoemaker, on 28 February 2001.": {
+   "src": "/audio/narration/b7b2544d4599aa55.mp3",
+   "dur": 4.71
+  },
+  "Frozen silence.": {
+   "src": "/audio/narration/a15d8d38d0fb3904.mp3",
+   "dur": 1.28
+  },
+  "The spacecraft succumbed to the extreme cold.": {
+   "src": "/audio/narration/7ff5825b4ddb3d12.mp3",
+   "dur": 2.52
+  },
+  "It had sent back 160,000 images, about 10 times more data than planned.": {
+   "src": "/audio/narration/38a85739016b8eca.mp3",
+   "dur": 5.57
+  },
+  "The temperature was minus 173 degrees Celsius.": {
+   "src": "/audio/narration/d4f3bba258bb7732.mp3",
+   "dur": 3.9
+  }
+ }
+}

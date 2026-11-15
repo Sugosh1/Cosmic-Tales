@@ -1,0 +1,13 @@
+{
+  "_comment": "Official NASA page per machine, for the timeline's 'Detailed info' button. From the user's Moon.docx (data-raw/nasa-links.docx) unless noted. The document's extra entries (Spirit & Opportunity, Phoenix & InSight, Dawn, Pioneer 10 & 11, Ingenuity) have no machine here and are not used.",
+  "links": {
+    "apollo11-lm": { "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059C", "from": "Moon.docx: Apollo Lunar Modules (1969-059C = Apollo 11 LM)" },
+    "apollo12-lm": { "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-099C", "from": "Moon.docx: ALSEP Scientific Packages (1969-099C = Apollo 12 LM / ALSEP)" },
+    "apollo15-lm": { "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-063C", "from": "Moon.docx: Lunar Roving Vehicles (1971-063C = Apollo 15 LM / ALSEP)" },
+    "surveyor3": { "url": "https://science.nasa.gov/mission/surveyor-3/", "from": "Moon.docx: Surveyor Landers" },
+    "mars-pathfinder": { "url": "https://science.nasa.gov/mission/mars-pathfinder/", "from": "Moon.docx: Sojourner Rover" },
+    "viking1": { "url": "https://science.nasa.gov/mission/viking-1/", "from": "NOT from Moon.docx: its 'Viking 1 & 2 Landers' link is the InSight page. Web search was blocked in the sandbox, so this is NASA Science's mission address for Viking 1 - unverified, user to check." },
+    "kepler": { "url": "https://science.nasa.gov/mission/kepler/", "from": "Moon.docx: Kepler Space Telescope" },
+    "near-shoemaker": { "url": "https://science.nasa.gov/mission/near-shoemaker/", "from": "Moon.docx: NEAR Shoemaker" }
+  }
+}

@@ -1,0 +1,5 @@
+Narration audio in this folder was generated with Kokoro-82M (https://github.com/hexgrad/kokoro),
+licensed under the Apache License 2.0. Voice: see manifest.json ("voice").
+Model weights: onnx-community/Kokoro-82M-v1.0-ONNX fp32 export (via npm kokoro-fp32*-shards,
+sha256 8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb). Voices: npm kokoro-js 1.2.1.
+Spoken text comes only from public/data/machines.json (see src/narration/script.js).

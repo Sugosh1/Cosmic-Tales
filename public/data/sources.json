@@ -1,0 +1,96 @@
+{
+ "title": "NEAR Shoemaker Images - Sources",
+ "intro": "All images from the NASA Image and Video Library (images.nasa.gov). NASA material is generally not copyrighted (public domain) per NASA media guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/ . Credit NASA/JHUAPL.",
+ "items": [
+  {
+   "title": "NEAR Historic First Image from Eros Orbit",
+   "file": "01_PIA02464.jpg",
+   "nasa_id": "PIA02464",
+   "center": "JPL",
+   "date": "2000-05-07",
+   "page": "https://images.nasa.gov/details/PIA02464",
+   "image": "https://images-assets.nasa.gov/image/PIA02464/PIA02464~orig.jpg"
+  },
+  {
+   "title": "Eros Eastern and Western Hemispheres",
+   "file": "02_PIA02474.jpg",
+   "nasa_id": "PIA02474",
+   "center": "JPL",
+   "date": "2000-05-07",
+   "page": "https://images.nasa.gov/details/PIA02474",
+   "image": "https://images-assets.nasa.gov/image/PIA02474/PIA02474~orig.jpg"
+  },
+  {
+   "title": "Mosaic of Mathilde",
+   "file": "03_PIA02477.jpg",
+   "nasa_id": "PIA02477",
+   "center": "JPL",
+   "date": "2000-05-07",
+   "page": "https://images.nasa.gov/details/PIA02477",
+   "image": "https://images-assets.nasa.gov/image/PIA02477/PIA02477~orig.jpg"
+  },
+  {
+   "title": "Mosaic of Eros Northern Hemisphere",
+   "file": "04_PIA02924.jpg",
+   "nasa_id": "PIA02924",
+   "center": "JPL",
+   "date": "2000-06-10",
+   "page": "https://images.nasa.gov/details/PIA02924",
+   "image": "https://images-assets.nasa.gov/image/PIA02924/PIA02924~orig.jpg"
+  },
+  {
+   "title": "The Subtle Colors of Eros",
+   "file": "05_PIA03139.jpg",
+   "nasa_id": "PIA03139",
+   "center": "JPL",
+   "date": "2001-02-17",
+   "page": "https://images.nasa.gov/details/PIA03139",
+   "image": "https://images-assets.nasa.gov/image/PIA03139/PIA03139~orig.jpg"
+  },
+  {
+   "title": "Eros: Closest View Yet! 36 km altitude",
+   "file": "06_PIA02951.jpg",
+   "nasa_id": "PIA02951",
+   "center": "JPL",
+   "date": "2000-08-05",
+   "page": "https://images.nasa.gov/details/PIA02951",
+   "image": "https://images-assets.nasa.gov/image/PIA02951/PIA02951~orig.jpg"
+  },
+  {
+   "title": "Eros at Closest Approach",
+   "file": "07_PIA03118.jpg",
+   "nasa_id": "PIA03118",
+   "center": "JPL",
+   "date": "2001-02-17",
+   "page": "https://images.nasa.gov/details/PIA03118",
+   "image": "https://images-assets.nasa.gov/image/PIA03118/PIA03118~orig.jpg"
+  },
+  {
+   "title": "Eros Littered Surface from Low Altitude",
+   "file": "08_PIA02956.jpg",
+   "nasa_id": "PIA02956",
+   "center": "JPL",
+   "date": "2000-08-05",
+   "page": "https://images.nasa.gov/details/PIA02956",
+   "image": "https://images-assets.nasa.gov/image/PIA02956/PIA02956~orig.jpg"
+  },
+  {
+   "title": "Eros Angular Eastern End",
+   "file": "09_PIA03106.jpg",
+   "nasa_id": "PIA03106",
+   "center": "JPL",
+   "date": "2001-02-17",
+   "page": "https://images.nasa.gov/details/PIA03106",
+   "image": "https://images-assets.nasa.gov/image/PIA03106/PIA03106~orig.jpg"
+  },
+  {
+   "title": "Landmarks at NEAR Shoemaker Touchdown Site",
+   "file": "10_PIA03144.jpg",
+   "nasa_id": "PIA03144",
+   "center": "JPL",
+   "date": "2001-02-17",
+   "page": "https://images.nasa.gov/details/PIA03144",
+   "image": "https://images-assets.nasa.gov/image/PIA03144/PIA03144~medium.jpg"
+  }
+ ]
+}

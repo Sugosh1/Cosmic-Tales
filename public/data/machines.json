@@ -1,0 +1,763 @@
+{
+  "_comment": "Normalised from the user-provided data folder only (raw/). Every value below is quoted or condensed from those files. null = not in data -> UI shows 'Data not available'. 'source' names the file each record came from.",
+  "bodies": [
+    {
+      "id": "moon",
+      "label": "Moon",
+      "icon": "🌙",
+      "place": "the Moon"
+    },
+    {
+      "id": "mars",
+      "label": "Mars",
+      "icon": "🔴",
+      "place": "Mars"
+    },
+    {
+      "id": "deepspace",
+      "label": "Deep Space",
+      "icon": "🛰️",
+      "place": "Deep Space"
+    }
+  ],
+  "machines": [
+    {
+      "id": "apollo11-lm",
+      "name": "Apollo 11 Lunar Module \"Eagle\"",
+      "aliases": [
+        "Eagle",
+        "LM-5",
+        "Apollo 11 LM/EASEP",
+        "EASEP"
+      ],
+      "body": "moon",
+      "type": "Lunar lander",
+      "surface": {
+        "lat": 0.67416,
+        "lon": 23.47314,
+        "site": "Mare Tranquilitatis (Sea of Tranquility)"
+      },
+      "launch": {
+        "date": "1969-07-16",
+        "vehicle": "Saturn 5",
+        "site": "Cape Canaveral, United States"
+      },
+      "purpose": "First crewed vehicle to land on the Moon",
+      "abandoned": "1969",
+      "status": "Descent stage left on the Moon",
+      "destination": "Moon",
+      "mass": "15103 kg",
+      "images": [],
+      "source": "display.xml (NSSDCA 1969-059C)",
+      "events": [
+        {
+          "type": "launch",
+          "date": "1969-07-16",
+          "title": "Liftoff!",
+          "text": "Eagle left Earth on top of a giant Saturn 5 rocket.",
+          "facts": {
+            "Rocket": "Saturn 5",
+            "Launch site": "Cape Canaveral, United States",
+            "Mass": "15103 kg"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "1969-07-20",
+          "title": "The Eagle has landed",
+          "text": "Eagle touched down at 20:17:40 UT. Armstrong radioed: \"Houston, Tranquility Base here - the Eagle has landed\".",
+          "facts": {
+            "Landing site": "Mare Tranquilitatis (Sea of Tranquility)",
+            "Crew": "Neil A. Armstrong, Edwin E. \"Buzz\" Aldrin, Jr."
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1969-07-21",
+          "title": "One small step",
+          "text": "Armstrong stepped onto the Moon: \"That's one small step for man, one giant leap for mankind\". The astronauts set up the EASEP science package and collected 21.55 kg of lunar rock and soil.",
+          "facts": {
+            "Samples": "21.55 kg",
+            "Distance walked": "about 250 meters"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "1969-07-21",
+          "title": "Leaving the Moon",
+          "text": "After 21 hours, 36 minutes on the surface, the top half of Eagle lifted off. The descent stage stayed behind on the Moon.",
+          "facts": {
+            "Time on surface": "21 hours, 36 minutes",
+            "Left behind": "Descent stage"
+          }
+        },
+        {
+          "type": "end",
+          "date": "1969-08-27",
+          "title": "Science package goes quiet",
+          "text": "The EASEP stopped accepting commands from Earth and the experiment ended.",
+          "facts": {
+            "Instrument": "EASEP (seismometer + dust detector)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apollo12-lm",
+      "name": "Apollo 12 Lunar Module \"Intrepid\"",
+      "aliases": [
+        "Intrepid",
+        "LM-6",
+        "Apollo 12 LM/ALSEP",
+        "LEM 12"
+      ],
+      "body": "moon",
+      "type": "Lunar lander",
+      "surface": {
+        "lat": -3.0128,
+        "lon": -23.4219,
+        "site": "Oceanus Procellarum"
+      },
+      "launch": {
+        "date": "1969-11-14",
+        "vehicle": "Saturn 5",
+        "site": "Cape Canaveral, United States"
+      },
+      "purpose": "Second crewed Moon landing, near Surveyor 3",
+      "abandoned": "1977",
+      "status": "Science station shut down",
+      "destination": "Moon",
+      "mass": "15235 kg",
+      "images": [],
+      "source": "display_1_.xml (NSSDCA 1969-099C)",
+      "events": [
+        {
+          "type": "launch",
+          "date": "1969-11-14",
+          "title": "Liftoff!",
+          "text": "Intrepid launched toward the Moon on a Saturn 5 rocket.",
+          "facts": {
+            "Rocket": "Saturn 5",
+            "Launch site": "Cape Canaveral, United States",
+            "Mass": "15235 kg"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "1969-11-19",
+          "title": "Pinpoint landing",
+          "text": "Intrepid landed within about 180 meters of the Surveyor 3 spacecraft, which had landed on April 20, 1967.",
+          "facts": {
+            "Landing site": "Oceanus Procellarum",
+            "Crew": "Charles P. \"Pete\" Conrad, Alan L. Bean"
+          }
+        },
+        {
+          "type": "anomaly",
+          "date": "1969-11-19",
+          "title": "Oops: camera vs. Sun",
+          "text": "The TV camera was accidentally pointed at the Sun while being set up. Its vidicon tube was damaged and the camera stopped working.",
+          "facts": {
+            "What broke": "TV camera vidicon tube"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1969-11-20",
+          "title": "Visiting an old robot",
+          "text": "On their second moonwalk, the astronauts visited Surveyor 3 and brought back about 10 kg of its parts for study on Earth. In total they collected 34.35 kg of rock and soil.",
+          "facts": {
+            "Surveyor parts": "about 10 kg",
+            "Samples": "34.35 kg"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "1969-11-20",
+          "title": "The first artificial moonquake",
+          "text": "After the crew left, the ascent stage was deliberately crashed into the Moon about 60 km from the seismic station, creating the first recorded artificial moonquake.",
+          "facts": {
+            "Impact point": "3.94 S, 338.80 E"
+          }
+        },
+        {
+          "type": "end",
+          "date": "1977-09-30",
+          "title": "Station shut down",
+          "text": "The ALSEP science station was shut down along with the other ALSEP stations.",
+          "facts": {
+            "Instrument": "ALSEP central station"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apollo15-lm",
+      "name": "Apollo 15 Lunar Module \"Falcon\"",
+      "aliases": [
+        "Falcon",
+        "LM-10",
+        "Apollo 15 LM/ALSEP",
+        "Rover 15",
+        "LEM 15"
+      ],
+      "body": "moon",
+      "type": "Lunar lander + rover",
+      "surface": {
+        "lat": 26.13239,
+        "lon": 3.6333,
+        "site": "Mare Imbrium, foot of the Apennine mountains"
+      },
+      "launch": {
+        "date": "1971-07-26",
+        "vehicle": "Saturn 5",
+        "site": "Cape Canaveral, United States"
+      },
+      "purpose": "Fourth crewed landing; first lunar rover drives",
+      "abandoned": "1977",
+      "status": "Science station shut down",
+      "destination": "Moon",
+      "mass": "16430 kg",
+      "images": [],
+      "source": "display_2_.xml (NSSDCA 1971-063C)",
+      "events": [
+        {
+          "type": "launch",
+          "date": "1971-07-26",
+          "title": "Liftoff!",
+          "text": "Falcon launched on a Saturn 5, carrying a Lunar Roving Vehicle folded inside.",
+          "facts": {
+            "Rocket": "Saturn 5",
+            "Launch site": "Cape Canaveral, United States",
+            "Mass": "16430 kg"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "1971-07-30",
+          "title": "Landing by the mountains",
+          "text": "Falcon landed at the foot of the Apennine mountain range.",
+          "facts": {
+            "Landing site": "Mare Imbrium",
+            "Crew": "David R. Scott, James B. Irwin"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1971-07-31",
+          "title": "First drive on the Moon",
+          "text": "The rover was unloaded and driven for the first time. It was the first vehicle of its kind used on the Moon and worked very well.",
+          "facts": {
+            "First traverse": "10.3 km to Hadley Rille"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1971-08-02",
+          "title": "Hammer and feather",
+          "text": "Scott dropped a hammer and a feather on live TV. In the Moon's vacuum they fell at the same rate!",
+          "facts": {
+            "Total samples": "77.31 kg",
+            "Total driven": "27.9 km"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "1971-08-03",
+          "title": "Ascent stage crashes",
+          "text": "After the crew docked with the command module, the ascent stage was released and hit the Moon about 2 hours later.",
+          "facts": {
+            "Impact point": "26.36 N, 0.25 E"
+          }
+        },
+        {
+          "type": "end",
+          "date": "1977-09-30",
+          "title": "Station shut down",
+          "text": "The ALSEP science station was shut down along with the other ALSEP stations.",
+          "facts": {
+            "Instrument": "ALSEP central station"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mars-pathfinder",
+      "name": "Mars Pathfinder & Sojourner",
+      "aliases": [
+        "Pathfinder",
+        "Sojourner",
+        "Carl Sagan Memorial Station"
+      ],
+      "body": "mars",
+      "type": "Lander + rover",
+      "surface": {
+        "lat": null,
+        "lon": null,
+        "site": "Ares Vallis, Mars"
+      },
+      "launch": {
+        "date": "1996-12-04",
+        "vehicle": "Delta II 7925",
+        "site": "Cape Canaveral Air Force Station, Florida, USA"
+      },
+      "purpose": "Test landing a lander and robotic rover on Mars",
+      "abandoned": "1997",
+      "status": "Mission ended",
+      "destination": "Mars",
+      "mass": null,
+      "images": [],
+      "source": "Mars_Pathfinder_NASA_Science.pdf",
+      "events": [
+        {
+          "type": "launch",
+          "date": "1996-12-04",
+          "title": "Liftoff!",
+          "text": "Pathfinder launched carrying a lander and a little rover called Sojourner.",
+          "facts": {
+            "Rocket": "Delta II 7925",
+            "Launch site": "Cape Canaveral Air Force Station, Florida, USA"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "1997-07-04",
+          "title": "Bouncing onto Mars",
+          "text": "A parachute slowed it, then giant airbags cushioned the crash. Pathfinder hit at about 14 m/s and bounced about 15 times, up to 15 meters high!",
+          "facts": {
+            "Landing site": "Ares Vallis",
+            "Airbag size": "about 5.8 meters",
+            "First": "First airbag landing on Mars"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "1997-07-05",
+          "title": "Sojourner rolls out",
+          "text": "On sol 2, Sojourner stood up to its full height of about 30 cm and rolled down the lander's ramp.",
+          "facts": {
+            "Rover mass": "10.6 kg",
+            "Named after": "Sojourner Truth"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1997-08",
+          "title": "Clues of ancient water",
+          "text": "Rounded pebbles suggested water once flowed here. It also found magnetic dust, dust devils and water-ice clouds.",
+          "facts": {
+            "Rock analyses": "more than 15",
+            "Big idea": "Mars may once have been warmer and wetter"
+          },
+          "dateLabel": "During the mission (1997)"
+        },
+        {
+          "type": "end",
+          "date": "1997-09-27",
+          "title": "Final transmission",
+          "text": "Pathfinder sent its last data after returning about 2.3 billion bits of information.",
+          "facts": {
+            "Lander images": "more than 16,500",
+            "Rover images": "550"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kepler",
+      "name": "Kepler Space Telescope (K2)",
+      "aliases": [
+        "Kepler",
+        "K2"
+      ],
+      "body": "deepspace",
+      "type": "Space telescope",
+      "launch": {
+        "date": "2009-03-06",
+        "vehicle": null,
+        "site": null
+      },
+      "purpose": "Hunt for Earth-size planets around other stars",
+      "abandoned": "2018",
+      "status": "Retired",
+      "destination": "Deep space (staring at Cygnus)",
+      "mass": null,
+      "images": [],
+      "source": "Kepler_K2_NASA_Science.pdf",
+      "events": [
+        {
+          "type": "launch",
+          "date": "2009-03-06",
+          "title": "Liftoff!",
+          "text": "Kepler launched with the largest digital camera sent to space at that time, ready to stare at 150,000 stars.",
+          "facts": {
+            "Mirror": "1.4 meters",
+            "Target": "Constellation Cygnus"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "2010-01",
+          "title": "First five planets",
+          "text": "In its first six weeks, Kepler found five exoplanets: Kepler 4b, 5b, 6b, 7b and 8b.",
+          "facts": {
+            "Planets": "Kepler 4b, 5b, 6b, 7b, 8b"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "2010-04",
+          "title": "A family of planets",
+          "text": "Kepler-9 became the first confirmed system with more than one planet crossing the same star.",
+          "facts": {
+            "Stars surveyed": "more than 156,000"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "2011-02",
+          "title": "Six worlds at Kepler-11",
+          "text": "A yellow dwarf about 2,000 light years away had six planets, all bigger than Earth.",
+          "facts": {
+            "Planets": "6"
+          }
+        },
+        {
+          "type": "anomaly",
+          "date": "2013-05",
+          "title": "A wheel breaks",
+          "text": "Kepler lost the second of its four reaction wheels and could no longer point steadily, ending the original mission.",
+          "facts": {
+            "Wheels needed": "3",
+            "Wheels left": "2"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "2013-06",
+          "title": "K2: steering with sunlight",
+          "text": "Engineers used the pressure of sunlight to keep Kepler pointed, like a kayak steering into the current. K2 completed 19 campaigns instead of the 10 expected.",
+          "facts": {
+            "Campaigns": "19",
+            "Stars surveyed": "more than 500,000"
+          },
+          "dateLabel": "After May 2013"
+        },
+        {
+          "type": "end",
+          "date": "2018-10-30",
+          "title": "Retired",
+          "text": "After running low on fuel, Kepler was retired. Scientists think 20 to 50 percent of stars may have small, possibly rocky planets in their habitable zones.",
+          "facts": {
+            "Legacy": "Passed the torch to TESS"
+          }
+        }
+      ]
+    },
+    {
+      "id": "surveyor3",
+      "name": "Surveyor 3",
+      "aliases": [
+        "Surveyor-C"
+      ],
+      "body": "moon",
+      "type": "Robotic lunar lander",
+      "surface": {
+        "lat": -3.0,
+        "lon": -23.41,
+        "site": "Southeastern Oceanus Procellarum"
+      },
+      "launch": {
+        "date": "1967-04-17",
+        "vehicle": "Atlas Centaur (AC-12)",
+        "site": "Cape Canaveral, Florida • Launch Complex 36B"
+      },
+      "purpose": "Test if the Moon's ground could hold an Apollo lander",
+      "abandoned": "1967",
+      "status": "Inactive since 1967",
+      "destination": "Moon",
+      "mass": "997.9 kg",
+      "images": [],
+      "source": "Surveyor_3_NASA_Science.pdf",
+      "events": [
+        {
+          "type": "launch",
+          "date": "1967-04-17",
+          "title": "Liftoff!",
+          "text": "Surveyor 3 launched on an Atlas Centaur. For the first time, a Surveyor carried a robot scoop that could dig into the Moon.",
+          "facts": {
+            "Rocket": "Atlas Centaur (AC-12)",
+            "Launch site": "Cape Canaveral, Launch Complex 36B",
+            "Mass": "997.9 kg"
+          }
+        },
+        {
+          "type": "anomaly",
+          "date": "1967-04-20",
+          "title": "Boing! Boing! Landing",
+          "text": "Shiny rocks confused the landing radar, so the engine didn't switch off in time. Surveyor 3 bounced twice, up to about 10 meters, before settling down safely.",
+          "facts": {
+            "Bounce 1": "about 10 m high",
+            "Bounce 2": "about 3 m high"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "1967-04-20",
+          "title": "Safe on the Moon",
+          "text": "Surveyor 3 settled in Oceanus Procellarum. Less than an hour later, it began sending pictures home.",
+          "facts": {
+            "Landing site": "3° S, 23.41° W",
+            "Pictures sent": "6,326"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1967-04-25",
+          "dateLabel": "During the mission (1967)",
+          "title": "Moon dirt = wet sand",
+          "text": "The scoop dug four trenches and did bearing and impact tests. The lunar soil felt like wet sand and was strong enough to hold an Apollo Lunar Module.",
+          "facts": {
+            "Trenches dug": "4",
+            "Soil strength": "about 98 kilopascals"
+          }
+        },
+        {
+          "type": "end",
+          "date": "1967-05-04",
+          "title": "Last contact",
+          "text": "Mission control heard from Surveyor 3 for the last time.",
+          "facts": {
+            "Mission length": "April 20 – May 4, 1967"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "1969-11-19",
+          "dateLabel": "Nov 1969",
+          "title": "Visitors from Apollo 12",
+          "text": "Astronauts Charles Conrad Jr. and Alan L. Bean landed about 180 meters away, walked over and brought back parts, including the soil scoop and the camera system.",
+          "facts": {
+            "Time on the Moon before visit": "nearly two and a half years"
+          }
+        }
+      ]
+    },
+    {
+      "id": "viking1",
+      "name": "Viking 1",
+      "aliases": [
+        "Viking-B",
+        "Viking Lander 1",
+        "Thomas Mutch Memorial Station"
+      ],
+      "body": "mars",
+      "type": "Orbiter + lander",
+      "surface": {
+        "lat": 22.483,
+        "lon": -47.94,
+        "site": "Western slopes of Chryse Planitia"
+      },
+      "launch": {
+        "date": "1975-08-20",
+        "vehicle": "Titan IIIE-Centaur",
+        "site": "Cape Canaveral, Fla. • Launch Complex 41"
+      },
+      "purpose": "First truly successful Mars landing; search for life",
+      "abandoned": "1982",
+      "status": "Lost contact (faulty command)",
+      "destination": "Mars",
+      "mass": "3,527 kg",
+      "images": [],
+      "source": "Viking_1_NASA_Science.pdf",
+      "events": [
+        {
+          "type": "launch",
+          "date": "1975-08-20",
+          "title": "Liftoff!",
+          "text": "Viking 1 launched with two parts: an orbiter to circle Mars and a lander to touch down. It was actually the second spacecraft built - the first one's batteries had been drained, so they swapped!",
+          "facts": {
+            "Rocket": "Titan IIIE-Centaur",
+            "Launch site": "Cape Canaveral, Launch Complex 41",
+            "Mass": "3,527 kg"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "1976-06-19",
+          "title": "In orbit around Mars",
+          "text": "After three course corrections, Viking 1 entered orbit around Mars.",
+          "facts": {
+            "First orbit": "1,500 × 50,300 km"
+          }
+        },
+        {
+          "type": "anomaly",
+          "date": "1976-06-20",
+          "title": "Too bumpy to land!",
+          "text": "New photos showed the planned landing site in Chryse was rougher than expected, so scientists picked a new spot on the western slopes of Chryse Planitia.",
+          "facts": {
+            "New target": "Chryse Planitia (Golden Plain)"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "1976-07-20",
+          "title": "Touchdown on Mars",
+          "text": "Viking Lander 1 set down safely - the first truly successful landing on Mars. It started taking color photos and a 300-degree panorama right away.",
+          "facts": {
+            "Landing site": "22.483° N, 47.94° W",
+            "Temperature": "-86 °C to -33 °C"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1976-07-28",
+          "title": "Scooping for life",
+          "text": "The robot arm scooped the first soil samples into a biology lab. Some tests looked like a weak 'maybe', but the search for organic compounds came back negative. The soil also had lots of sulfur.",
+          "facts": {
+            "Samples": "4",
+            "Organics found": "No"
+          }
+        },
+        {
+          "type": "end",
+          "date": "1980-08-07",
+          "title": "Orbiter switches off",
+          "text": "The orbiter ran out of attitude-control propellant on its 1,489th orbit and was shut down.",
+          "facts": {
+            "Orbits": "1,489"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "1982-01",
+          "title": "A new name",
+          "text": "The lander was renamed the Thomas Mutch Memorial Station, honoring the leader of the Viking imaging team.",
+          "facts": {
+            "Named after": "Thomas A. Mutch (1931-1980)"
+          }
+        },
+        {
+          "type": "end",
+          "date": "1982-11-11",
+          "title": "Silence",
+          "text": "A faulty command sent from Earth cut off communications. Attempts to reconnect failed.",
+          "facts": {
+            "Cause": "Faulty command from Earth"
+          }
+        }
+      ]
+    },
+    {
+      "id": "near-shoemaker",
+      "name": "NEAR Shoemaker",
+      "aliases": [
+        "NEAR",
+        "Near Earth Asteroid Rendezvous"
+      ],
+      "body": "deepspace",
+      "type": "Asteroid orbiter",
+      "launch": {
+        "date": "1996-02-17",
+        "vehicle": "Delta 7925-8",
+        "site": "Cape Canaveral, Fla. • Launch Complex 17B"
+      },
+      "purpose": "First to orbit and land on an asteroid (433 Eros)",
+      "abandoned": "2001",
+      "status": "Lost contact (extreme cold)",
+      "destination": "Asteroid 433 Eros",
+      "mass": "805 kg",
+      "images": [],
+      "source": "NEAR_Shoemaker_NASA_Science.pdf",
+      "events": [
+        {
+          "type": "launch",
+          "date": "1996-02-17",
+          "title": "Liftoff!",
+          "text": "NEAR launched as the very first mission of NASA's low-cost Discovery program.",
+          "facts": {
+            "Rocket": "Delta 7925-8",
+            "Launch site": "Cape Canaveral, Launch Complex 17B",
+            "Mass": "805 kg"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1997-06-27",
+          "title": "Hello, Mathilde",
+          "text": "On the way, NEAR zipped past asteroid 253 Mathilde. It's covered in craters and less dense than expected.",
+          "facts": {
+            "Closest approach": "about 1,200 km",
+            "Flyby length": "25 minutes"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "1998-01-23",
+          "title": "Slingshot past Earth",
+          "text": "NEAR flew by Earth for a gravity assist toward Eros.",
+          "facts": {
+            "Closest approach": "about 540 km"
+          }
+        },
+        {
+          "type": "anomaly",
+          "date": "1998-12-20",
+          "title": "Engine burn aborted",
+          "text": "An engine burn stopped early, so NEAR couldn't meet Eros on time. Engineers switched to a backup plan.",
+          "facts": {
+            "Delay": "about a year"
+          }
+        },
+        {
+          "type": "discovery",
+          "date": "1998-12-23",
+          "title": "First look at Eros",
+          "text": "NEAR flew past Eros and found it was smaller than expected, with two craters and a long ridge.",
+          "facts": {
+            "Distance": "about 3,827 km"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "2000-02-14",
+          "title": "First asteroid orbiter!",
+          "text": "NEAR went into orbit around Eros - the first human-made object to orbit an asteroid.",
+          "facts": {
+            "Orbit": "about 321 × 366 km"
+          }
+        },
+        {
+          "type": "milestone",
+          "date": "2000-03-14",
+          "title": "Renamed NEAR Shoemaker",
+          "text": "NASA renamed the spacecraft after geologist Eugene M. Shoemaker.",
+          "facts": {
+            "Named after": "Eugene M. Shoemaker (1928–1997)"
+          }
+        },
+        {
+          "type": "arrival",
+          "date": "2001-02-12",
+          "title": "Landing on an asteroid",
+          "text": "NEAR wasn't built to land, but it gently touched down at 6.4 km/h - and survived! It kept sending data for about two weeks.",
+          "facts": {
+            "Landing speed": "6.4 km/h",
+            "Photos on the way down": "69"
+          }
+        },
+        {
+          "type": "end",
+          "date": "2001-02-28",
+          "title": "Frozen silence",
+          "text": "Last contact. The spacecraft succumbed to the extreme cold. It had sent back 160,000 images, about 10 times more data than planned.",
+          "facts": {
+            "Temperature": "-173 °C",
+            "Images": "160,000"
+          }
+        }
+      ]
+    }
+  ]
+}

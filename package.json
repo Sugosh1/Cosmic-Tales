@@ -1,0 +1,23 @@
+{
+  "name": "cosmic-tales",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "narration": ".kokoro/venv/bin/python scripts/make_narration.py",
+    "assistant": "python3 scripts/build_assistant.py && node scripts/test_assistant.mjs"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8"
+  }
+}
