@@ -8,6 +8,7 @@ import { openCard, closeCard } from './ui/CosmicCard.js';
 import { openTimeline, closeTimeline } from './ui/Timeline.js';
 import { Ambient } from './ui/Ambient.js';
 import { initAssistant } from './ui/Assistant.js';
+import { initPWA } from './pwa/register.js';
 
 const loaderText = document.getElementById('loader-text'), fill = document.getElementById('loader-fill');
 const progress = (p, msg) => { fill.style.width = Math.round(p * 100) + '%'; if (msg) loaderText.textContent = msg; };
@@ -72,5 +73,5 @@ async function boot() {
 }
 boot();
 
-// Production only: keep narration clips on the device for repeat visits (public/sw.js).
-if (import.meta.env.PROD && 'serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+// Installable app + offline copies of what was already seen (production only; see src/pwa/).
+initPWA();

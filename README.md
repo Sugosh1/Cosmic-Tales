@@ -108,6 +108,16 @@ Netlify/Cloudflare Pages, `vercel.json` for Vercel, and the `vite preview` serve
   Two copies: `public/models/lem/apollo_lm.glb` (close-ups, 1.06 MB) and `apollo_lm_far.glb` (136 KB);
   set `LEM_MAX_POLYS=30000` / `1200` for each. The original is kept as `data-raw/lem/apollo-lm-source.blend`.
 
+## Installable app (PWA)
+- `public/manifest.webmanifest` + `public/icons/` (made by `python3 scripts/make_icons.py`).
+- `npm run build` writes `dist/sw.js` from `src/pwa/sw.template.js` (plugin in `vite.config.js`): the app
+  shell and `/data` JSON are saved at install; models, photos and audio only when first used, keyed by a
+  content hash so a redeploy re-downloads only changed files. Pages and data always try the network first.
+  Audio Range requests (seeking) are answered from the saved copy.
+- `src/pwa/register.js` registers it on built sites only (checks for a new version on every open), removes
+  any worker on the dev server, and shows a small notice when something isn't saved and there's no internet.
+- `public/_headers` (Netlify) and `vercel.json` keep `sw.js`, the page and the manifest uncached by browsers.
+
 ## Space Guide (chat)
 A floating astronaut (drag it anywhere) opens a chat that answers questions **only** from the documents in
 `data-raw/assistant/` (the user's Data.zip: 5 NASA Science PDFs + 3 NSSDCA pages).
