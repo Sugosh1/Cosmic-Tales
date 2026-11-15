@@ -64,15 +64,16 @@ export function openTimeline(m) {
   let cur = -1, spinTimer = null;
 
   // ---------- story player: slideshow + narration under one button ----------
-  // playing  - the button state (true = "Pause" shown). Starts true: the story begins on open.
+  // playing  - the button state (true = "Pause" shown). Starts false: nothing plays until Play is pressed.
   // silent   - no voice available (unsupported or it failed): slides advance on a timer instead.
   // doneAt   - the event whose narration has finished (so Play after a pause in the gap moves on).
-  let playing = true, silent = !narrationSupported, doneAt = -1, advance = null, settle = null;
+  let playing = false, silent = !narrationSupported, doneAt = -1, advance = null, settle = null;
   const btn = layer.querySelector('[data-play]'), lbl = btn.querySelector('.narr-lbl'), msg = layer.querySelector('.narr-msg');
   const article = () => stage.lastElementChild;
   const render = () => {
     btn.classList.toggle('playing', playing); btn.classList.toggle('paused', !playing);
-    btn.classList.toggle('voice', playing && !silent);   // sound-wave animation while the voice is on
+    btn.classList.toggle('voice', playing);   // equalizer animation while the story plays (replaces the ▶)
+    gallery.setPlaying(playing);              // photos slide only while playing
     btn.setAttribute('aria-pressed', playing);
     lbl.textContent = playing ? CONFIG.strings.pause : CONFIG.strings.play;
     btn.title = playing ? 'Pause the story' : 'Play the story';
@@ -201,10 +202,9 @@ export function openTimeline(m) {
   layer.querySelector('[data-back]').onclick = () => { teardown(); closeTimeline(true); bus.emit('card:open', m); };
   layer._teardown = teardown;
   layer._narrator = narrator;   // for tests
-  narrator?.unlock();   // inside the click that opened the timeline, so the story may start with sound
+  narrator?.unlock();   // inside the click that opened the timeline, so a later Play can start with sound
   render();
-  show(0, false);
-  clearTimers(); startEvent();   // the story starts by itself
+  show(0, false);       // opens paused on the first event; Play starts the voice and the slideshow
   bar.focus();
 }
 

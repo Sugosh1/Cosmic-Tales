@@ -18,7 +18,8 @@ FOLDERS = {
     '11': 'apollo11-lm', 'apolo 12': 'apollo12-lm', 'apolo 15': 'apollo15-lm', 'kepler': 'kepler',
     'mars path finder': 'mars-pathfinder', 'near shoo maker': 'near-shoemaker', 's3': 'surveyor3', 'viking 1': 'viking1',
 }
-# Photo that shows the machine itself (checked by eye). surveyor3: its folder has none -> no card photo.
+# Photo that shows the machine itself (checked by eye). surveyor3: its folder has none, so (as the user
+# asked) its first photo is used.
 CARD = {
     'apollo11-lm': 'apolo 11 2.webp',                                   # Eagle on the surface
     'apollo12-lm': '2',                                                  # Intrepid on the surface
@@ -27,6 +28,7 @@ CARD = {
     'mars-pathfinder': 'images.jfif',                                    # Pathfinder lander on Mars
     'near-shoemaker': 'WhatsApp Image 2026-11-15 at 12.23.57 PM.jpeg',   # the NEAR spacecraft
     'viking1': 'images (2).jfif',                                        # Viking 1 lander
+    'surveyor3': '1.jpg',                                                # user's choice: any photo from its folder
 }
 MAX = 1600
 

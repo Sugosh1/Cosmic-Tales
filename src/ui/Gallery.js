@@ -2,7 +2,8 @@ import { CONFIG } from '../config.js';
 import { esc } from '../core/bus.js';
 import { placeholderArt } from '../core/store.js';
 
-// Timeline photo window: the machine's own photos crossfade every CONFIG.gallerySlideMs and loop.
+// Timeline photo window: the machine's own photos crossfade every CONFIG.gallerySlideMs and loop,
+// but only while the story is playing (setPlaying); paused, it stays on the current photo.
 // "All Images" below it opens a full-screen viewer that steps through them one by one.
 export function createGallery(m) {
   const photos = m.gallery || [];
@@ -11,7 +12,7 @@ export function createGallery(m) {
   if (!photos.length) {
     // no photos for this machine: keep the illustrated placeholder
     el.innerHTML = `<div class="gal-frame"><img class="gal-img show" src="${placeholderArt(m.name, 'milestone', 3)}" alt="No photos for ${esc(m.name)} yet" /></div>`;
-    return { el, destroy() {} };
+    return { el, setPlaying() {}, destroy() {} };
   }
   el.innerHTML = `
     <div class="gal-frame" role="img" aria-label="Photos of ${esc(m.name)}">
@@ -21,7 +22,7 @@ export function createGallery(m) {
     </div>
     <button type="button" class="gal-all">All Images</button>`;
   const [a, b] = el.querySelectorAll('.gal-img'), bg = el.querySelector('.gal-bg'), dots = [...el.querySelectorAll('.gal-dots i')];
-  let i = -1, front = a, timer = null, alive = true;
+  let i = -1, front = a, timer = null, alive = true, playing = false;
   const load = (src) => new Promise((res) => { const im = new Image(); im.decoding = 'async'; im.onload = im.onerror = () => res(); im.src = src; });
   const go = async (k) => {
     k = (k + photos.length) % photos.length;
@@ -35,10 +36,10 @@ export function createGallery(m) {
     i = k;
     load(photos[(k + 1) % photos.length].src); // warm the next one
   };
-  const run = () => { clearInterval(timer); if (photos.length > 1) timer = setInterval(() => go(i + 1), CONFIG.gallerySlideMs); };
-  go(0); run();
+  const run = () => { clearInterval(timer); if (playing && photos.length > 1) timer = setInterval(() => go(i + 1), CONFIG.gallerySlideMs); };
+  go(0);
   el.querySelector('.gal-all').onclick = () => { clearInterval(timer); openViewer(m, photos, Math.max(0, i), (last) => { go(last); run(); }); };
-  return { el, destroy() { alive = false; clearInterval(timer); } };
+  return { el, setPlaying(on) { if (on !== playing) { playing = on; run(); } }, destroy() { alive = false; clearInterval(timer); } };
 }
 
 /** Full-screen viewer: one photo at a time, arrows / swipe / keys, Esc or ✕ to close. */

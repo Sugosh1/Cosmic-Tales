@@ -338,7 +338,12 @@
    ]
   },
   "surveyor3": {
-   "card": null,
+   "card": {
+    "src": "/images/surveyor3/01.webp",
+    "w": 490,
+    "h": 430,
+    "original": "s3/1.jpg"
+   },
    "gallery": [
     {
      "src": "/images/surveyor3/01.webp",
