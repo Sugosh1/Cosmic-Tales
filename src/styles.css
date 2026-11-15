@@ -210,7 +210,6 @@ body.has-machine-bar #credits-btn { bottom: 86px; }
 #credits-panel li { font-size: .8rem; line-height: 1.35; padding: 8px 10px; border-radius: 10px; background: rgba(255,255,255,.04); }
 #credits-panel li b { font-size: .82rem; }
 #credits-panel a { color: var(--accent); }
-#credits-panel .panel-head { justify-content: flex-end; }
 #credits-panel li { word-break: break-all; }
 
 /* ---------- Timeline ---------- */

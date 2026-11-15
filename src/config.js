@@ -14,7 +14,7 @@ export const CONFIG = {
   photosUrl: '/data/photos.json',
   sourcesUrl: '/data/sources.json',
   nasaLinksUrl: '/data/nasa-links.json',
-  sourcesTop: ['https://sketchfab.com/'],   // where the 3D models come from: first line of the Sources list   // official NASA page per machine (timeline 'Detailed info' button)
+  sourcesTop: [{ label: '3D models of planets', url: 'https://sketchfab.com/' }],   // first lines of the Resources list   // official NASA page per machine (timeline 'Detailed info' button)
   gallerySlideMs: 3000,   // timeline photo slideshow: time per photo
 
   // Space Guide chat (src/ui/Assistant.js). Answers only from public/data/assistant-index.json,

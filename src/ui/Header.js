@@ -69,10 +69,11 @@ export function initHeader() {
     const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
     const [s, nasa] = await Promise.all([get(CONFIG.sourcesUrl), get(CONFIG.nasaLinksUrl)]);
     const fromText = (t) => (t || '').match(/https:\/\/[^\s)]+[^\s).,]/g) || [];
-    const urls = [...CONFIG.sourcesTop, ...fromText(s?.intro), ...(s?.items || []).map((it) => it.page),
+    const urls = [...fromText(s?.intro), ...(s?.items || []).map((it) => it.page),
       ...store.machines.map((m) => nasa?.links?.[m.id]?.url)];   // only machines this site actually has
     const unique = [...new Set(urls.filter((u) => /^https:\/\//.test(u || '')))];
-    ul.innerHTML = unique.map((u) => `<li>${link(u)}</li>`).join('') || `<li>${CONFIG.fallback}</li>`;
+    const top = CONFIG.sourcesTop.map((t) => `<li>${esc(t.label)} - ${link(t.url)}</li>`).join('');
+    ul.innerHTML = top + unique.filter((u) => !CONFIG.sourcesTop.some((t) => t.url === u)).map((u) => `<li>${link(u)}</li>`).join('');
     cPanel.hidden = false;
   };
 
