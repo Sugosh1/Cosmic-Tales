@@ -59,19 +59,20 @@ export function initHeader() {
   barList.addEventListener('scroll', edges, { passive: true }); addEventListener('resize', edges);
   barList.addEventListener('wheel', (e) => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && barList.scrollWidth > barList.clientWidth) { barList.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
 
-  // Sources panel: public/data/sources.json, built from the user's SOURCES.md (scripts/build_sources.py)
+  // Sources panel: just the links - Sketchfab (3D models) first, then every link in the user's SOURCES.md
+  // (public/data/sources.json), then the official NASA page of each machine on the site (public/data/nasa-links.json).
   const cBtn = document.getElementById('credits-btn'), cPanel = document.getElementById('credits-panel');
   const link = (u) => (/^https:\/\//.test(u || '') ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https:\/\//, ''))}</a>` : '');
   cBtn.onclick = async () => {
     if (!cPanel.hidden) { cPanel.hidden = true; return; }
-    const ul = document.getElementById('credits-list'), intro = document.getElementById('credits-intro');
-    try {
-      const s = await (await fetch(CONFIG.sourcesUrl)).json();
-      document.getElementById('credits-title').textContent = s.title || 'Sources';
-      intro.innerHTML = esc(s.intro || '').replace(/https:\/\/\S+?(?=\s|$)/g, (u) => link(u.replace(/&amp;/g, '&')));
-      ul.innerHTML = (s.items || []).map((it, k) => `<li><b>${k + 1}. ${esc(it.title)}</b><br>${[it.nasa_id && 'NASA ID ' + esc(it.nasa_id), it.center && esc(it.center), it.date && esc(it.date)].filter(Boolean).join(' · ')}<br>${link(it.page)}</li>`).join('')
-        || `<li>${CONFIG.fallback}</li>`;
-    } catch { intro.textContent = ''; ul.innerHTML = `<li>${CONFIG.fallback}</li>`; }
+    const ul = document.getElementById('credits-list');
+    const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const [s, nasa] = await Promise.all([get(CONFIG.sourcesUrl), get(CONFIG.nasaLinksUrl)]);
+    const fromText = (t) => (t || '').match(/https:\/\/[^\s)]+[^\s).,]/g) || [];
+    const urls = [...CONFIG.sourcesTop, ...fromText(s?.intro), ...(s?.items || []).map((it) => it.page),
+      ...store.machines.map((m) => nasa?.links?.[m.id]?.url)];   // only machines this site actually has
+    const unique = [...new Set(urls.filter((u) => /^https:\/\//.test(u || '')))];
+    ul.innerHTML = unique.map((u) => `<li>${link(u)}</li>`).join('') || `<li>${CONFIG.fallback}</li>`;
     cPanel.hidden = false;
   };
 
