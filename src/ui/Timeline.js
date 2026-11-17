@@ -160,11 +160,17 @@ export function openTimeline(m) {
         ${facts ? `<dl class="facts">${facts}</dl>` : ''}
         <div class="tl-count">Event ${i + 1} of ${evs.length}</div>
       </div></article>`;
-    const old = stage.firstElementChild;
-    if (old && animate) gsap.to(old, { x: -60 * dir, opacity: 0, duration: 0.3, onComplete: () => old.remove() });
+    // Only one event's text on screen: on quick key presses, texts still sliding are removed at once,
+    // and the last one slides out before the new one slides in (so they never overlap).
+    const olds = [...stage.children];
+    olds.forEach((o) => gsap.killTweensOf(o));
+    const old = olds.pop();
+    olds.forEach((o) => o.remove());
+    const OUT = 0.15;
+    if (old && animate) gsap.to(old, { x: -40 * dir, opacity: 0, duration: OUT, ease: 'power1.in', onComplete: () => old.remove() });
     else old?.remove();
     stage.insertAdjacentHTML('beforeend', html);
-    gsap.fromTo(stage.lastElementChild, { x: 60 * dir, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, delay: animate && old ? 0.15 : 0, ease: 'power2.out' });
+    gsap.fromTo(stage.lastElementChild, { x: 60 * dir, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, delay: animate && old ? OUT : 0, ease: 'power2.out' });
     onEventChange(auto);
     if (narrator) preloadAround(m, i);   // this event's clips now, the neighbours right after
   };
