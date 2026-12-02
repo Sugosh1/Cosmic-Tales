@@ -1,5 +1,7 @@
 # Cosmic Tales
 
+**Live site: https://poetic-gaufre-d6eb2a.netlify.app**
+
 An interactive 3D tour of the solar system for students aged 10 to 17. You fly around and find real NASA machines left on the Moon, on Mars and in deep space. Each machine has a **Cosmic Card** and a **mission timeline** you can scrub through.
 
 ## Run it
